@@ -1,8 +1,31 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>
       DOC Lab Model Reduction Engine (Dawn Vulture)
     </title>
+
+    <link href="{{ url_for('static', filename='index.css' )}}" type="text/css" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='scrollbar.css' )}}" type="text/css" rel="stylesheet" />
   </head>
+  <body>
+    <div id="navbar">
+      <span id="program-title">Dawn Vulture</span>
+      <div class="button" id="add-eq">Add model equation</div>
+      <div class="button" id="one-eq">Analyze one equation</div>
+      <div class="button" id="switch-mode">Switch mode</div>
+    </div>
+    <div id="console-frame">
+      <div class="console-output" id="c-out"></div>
+    </div>
+    <div class="console-input">
+      <span id="mov-left-ci">>: <input type="text" id="user-input" class="text-input" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"/></span>
+    </div>
+
+    <script src="{{ url_for('static', filename='index.js' )}}"></script>
+    <script src="{{ url_for('static', filename='buttons.js' )}}"></script>
+  </body>
 </html>

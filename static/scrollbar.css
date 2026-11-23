@@ -1,0 +1,22 @@
+#console-frame {
+  scrollbar-width: thin;
+  scrollbar-color: #2b594b #050708;
+}
+
+#console-frame::-webkit-scrollbar {
+  width: 14px;
+}
+
+#console-frame::-webkit-scrollbar-track {
+  background-color: #050708;
+  border-left: 1px solid #2b594b;
+}
+
+#console-frame::-webkit-scrollbar-thumb {
+  background-color: #2b594b;
+  border: 3px solid #050708;
+}
+
+#console-frame::-webkit-scrollbar-thumb:hover {
+  background-color: #c8eeb2;
+}
