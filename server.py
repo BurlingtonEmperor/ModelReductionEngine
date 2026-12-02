@@ -42,8 +42,10 @@ def index():
 def algdiff_single():
   user_input = request.get_json()
   algdiff_eq = user_input.get("algdiff_eq")
+  state_var = user_input.get("state_var")
+  ind_var = user_input.get("ind_var")
 
-  model_node = parse_algdiff_symbol(algdiff_eq, state_var_name="T_pv", indep_var_name="t")
+  model_node = parse_algdiff_symbol(algdiff_eq, state_var_name=str(state_var), indep_var_name=str(ind_var))
 
   return_list = [
       str(model_node['formatted_ode']),

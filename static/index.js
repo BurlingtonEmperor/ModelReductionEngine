@@ -93,13 +93,28 @@ userInput.addEventListener("keydown", function (event) {
                       inputsOrder++;
                       break;
                     case 1:
+                      inputsArray.push(String(command));
+                      addConsoleOutput("Please enter your state variable name: ");
+
+                      inputsOrder++;
+                      break;
+                    case 2:
+                      inputsArray.push(String(command));
+                      addConsoleOutput("Please enter your independent varialbe name: ");
+
+                      inputsOrder++;
+                      break;
+                    case 3:
+                      inputsArray.push(String(command));
                       fetch ("/algdiff_single", {
                         method : "POST",
                         headers : {
                           "Content-Type" : "application/json"
                         },
                         body : JSON.stringify({
-                          algdiff_eq : String(command)
+                          algdiff_eq : inputsArray[0],
+                          state_var : inputsArray[1],
+                          ind_var : inputsArray[2],
                         })
                       })
                       .then(response => response.text())
